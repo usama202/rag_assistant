@@ -62,7 +62,7 @@ CHUNK_OVERLAP = 100
 
 TOP_K = 4
 
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 
 # ---------------------------------------------------------
